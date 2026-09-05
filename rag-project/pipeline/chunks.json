@@ -1,0 +1,695 @@
+[
+  {
+    "id": "c001",
+    "page": 1,
+    "clause_id": "S1",
+    "heading": "Scope. This standard specifies requirements for the integrity\u2026",
+    "text": "S1. Scope. This standard specifies requirements for the integrity of motor vehicle fuel systems."
+  },
+  {
+    "id": "c002",
+    "page": 1,
+    "clause_id": "S2",
+    "heading": "Purpose. The purpose of this standard is to\u2026",
+    "text": "S2. Purpose. The purpose of this standard is to reduce deaths and injuries occurring from fires that result\nfrom fuel spillage during and after motor vehicle crashes, and resulting from ingestion of fuels during\nsiphoning."
+  },
+  {
+    "id": "c003",
+    "page": 1,
+    "clause_id": "S3",
+    "heading": "Application. This standard applies to passenger cars, and\u2026",
+    "text": "S3. Application. This standard applies to passenger cars, and to multipurpose passenger vehicles, trucks\nand buses that have a GVWR of 4,536 kg or less and use fuel with a boiling point above 0 degrees C, and\nto school buses that have a GVWR greater than 4,536 kg and use fuel with a boiling point above 0 degrees\nC."
+  },
+  {
+    "id": "c004",
+    "page": 1,
+    "clause_id": "S4",
+    "heading": "Definition. Fuel spillage means the fall, flow, or\u2026",
+    "text": "S4. Definition. Fuel spillage means the fall, flow, or run of fuel from the vehicle but does not include\nwetness resulting from capillary action."
+  },
+  {
+    "id": "c005",
+    "page": 1,
+    "clause_id": "S5",
+    "heading": "General requirements.",
+    "text": "S5. General requirements."
+  },
+  {
+    "id": "c006",
+    "page": 1,
+    "clause_id": "S5.1",
+    "heading": "Passenger cars, and multipurpose passenger vehicles, trucks, and\u2026",
+    "text": "S5.1 Passenger cars, and multipurpose passenger vehicles, trucks, and buses with a GVWR of 10,000\npounds or less. Each passenger car and each multipurpose passenger vehicle, truck, and bus with a\nGVWR of 10,000 pounds or less shall meet the requirements of"
+  },
+  {
+    "id": "c007",
+    "page": 1,
+    "clause_id": "S6.4",
+    "heading": "Each of these types of vehicles that is\u2026",
+    "text": "S6.4. Each of these types of\nvehicles that is manufactured to use alcohol fuels shall also meet the requirements of"
+  },
+  {
+    "id": "c008",
+    "page": 1,
+    "clause_id": "S5.2",
+    "heading": "[Reserved]",
+    "text": "S5.2 [Reserved]"
+  },
+  {
+    "id": "c009",
+    "page": 1,
+    "clause_id": "S5.3",
+    "heading": "[Reserved]",
+    "text": "S5.3 [Reserved]"
+  },
+  {
+    "id": "c010",
+    "page": 1,
+    "clause_id": "S5.4",
+    "heading": "Schoolbuses with a GVWR greater than 10,000 pounds.\u2026",
+    "text": "S5.4 Schoolbuses with a GVWR greater than 10,000 pounds. Each schoolbus with a GVWR greater than\n10,000 pounds shall meet the requirements of"
+  },
+  {
+    "id": "c011",
+    "page": 1,
+    "clause_id": "S6.5",
+    "heading": "Each schoolbus with a GVWR greater than 10,000\u2026",
+    "text": "S6.5. Each schoolbus with a GVWR greater than 10,000\npounds that is manufactured to use alcohol fuels shall meet the requirements of"
+  },
+  {
+    "id": "c012",
+    "page": 1,
+    "clause_id": "S5.5",
+    "heading": "Fuel spillage; Barrier crash. Fuel spillage in any\u2026",
+    "text": "S5.5 Fuel spillage; Barrier crash. Fuel spillage in any fixed or moving barrier crash test shall not exceed 28\ng from impact until motion of the vehicle has ceased, and shall not exceed a total of 142 g in the 5-minute\nperiod following cessation of motion. For the subsequent 25-minute period, fuel spillage during any 1\nminute interval shall not exceed 28 g."
+  },
+  {
+    "id": "c013",
+    "page": 1,
+    "clause_id": "S5.6",
+    "heading": "Fuel spillage; rollover. Fuel spillage in any rollover\u2026",
+    "text": "S5.6 Fuel spillage; rollover. Fuel spillage in any rollover test, from the onset of rotational motion, shall not\nexceed a total of 142 g for the first 5 minutes of testing at each successive 90 degree increment. For the\nremaining test period, at each increment of 90 degrees fuel spillage during any 1 minute interval shall not\nexceed 28 g.\nPage 1 \u2014 49 CFR 571.301"
+  },
+  {
+    "id": "c014",
+    "page": 2,
+    "clause_id": "S5.7",
+    "heading": "Alcohol fuel vehicles. Each vehicle manufactured to operate\u2026",
+    "text": "S5.7. Alcohol fuel vehicles. Each vehicle manufactured to operate on an alcohol fuel (e.g., methanol,\nethanol) or a fuel blend containing at least 20 percent alcohol fuel shall meet the requirements of"
+  },
+  {
+    "id": "c015",
+    "page": 2,
+    "clause_id": "S6",
+    "heading": "Test requirements. Each vehicle with a GVWR of\u2026",
+    "text": "S6. Test requirements. Each vehicle with a GVWR of 4,536 kg or less shall be capable of meeting the\nrequirements of any applicable barrier crash test followed by a static rollover, without alteration of the\nvehicle during the test sequence. A particular vehicle need not meet further requirements after having\nbeen subjected to a single barrier crash test and a static rollover test. Where manufacturer options are\nspecified in this standard, the manufacturer must select an option not later than the time it certifies the\nvehicle and may not thereafter select a different option for that vehicle. Each manufacturer must, upon\nrequest from the National Highway Traffic Safety Administration, provide information regarding which of\nthe compliance options it has selected for a particular vehicle or make/model."
+  },
+  {
+    "id": "c016",
+    "page": 2,
+    "clause_id": "S6.1",
+    "heading": "Frontal barrier crash. When the vehicle travelling longitudinally\u2026",
+    "text": "S6.1 Frontal barrier crash. When the vehicle travelling longitudinally forward at any speed up to and\nincluding 48 km/h impacts a fixed collision barrier that is perpendicular to the line of travel of the vehicle, or\nat any angle up to 30 degrees in either direction from the perpendicular to the line of travel of the vehicle,\nwith 50th-percentile test dummies as specified in part 572 of this chapter at each front outboard designated\nseating position and at any other position whose protection system is required to be tested by a dummy\nunder the provisions of Standard No. 208, under the applicable conditions of S7, fuel spillage shall not\nexceed the limits of"
+  },
+  {
+    "id": "c017",
+    "page": 2,
+    "clause_id": "S6.2",
+    "heading": "Rear moving barrier crash.",
+    "text": "S6.2 Rear moving barrier crash."
+  },
+  {
+    "id": "c018",
+    "page": 2,
+    "clause_id": "S6.2(a)",
+    "heading": "Vehicles manufactured before September 1, 2006. When the\u2026",
+    "text": "S6.2(a) Vehicles manufactured before September 1, 2006. When the vehicle is impacted from the rear by\nthe barrier specified in"
+  },
+  {
+    "id": "c019",
+    "page": 2,
+    "clause_id": "S7.3(a)",
+    "heading": "of this standard moving at 48 km/h, with\u2026",
+    "text": "S7.3(a) of this standard moving at 48 km/h, with 50th percentile test dummies as\nspecified in part 572 of this chapter at each front outboard designated seating position, under the\napplicable conditions of S7, fuel spillage must not exceed the limits of"
+  },
+  {
+    "id": "c020",
+    "page": 2,
+    "clause_id": "S6.2(b)",
+    "heading": "Vehicles manufactured on or after September 1, 2006.\u2026",
+    "text": "S6.2(b) Vehicles manufactured on or after September 1, 2006. When the vehicle is impacted from the rear\nby a moving deformable barrier 80 plus/minus 1.0 km/h with a 70 percent overlap, with 50th percentile test\ndummies as specified in part 572 of this chapter at each front outboard designated seating position, under\nthe applicable conditions of S7, fuel spillage must not exceed the limits of"
+  },
+  {
+    "id": "c021",
+    "page": 2,
+    "clause_id": "S6.2(c)",
+    "heading": "Small volume manufacturers. Notwithstanding",
+    "text": "S6.2(c) Small volume manufacturers. Notwithstanding"
+  },
+  {
+    "id": "c022",
+    "page": 2,
+    "clause_id": "S6.2(b)",
+    "heading": "of this standard, vehicles manufactured on or after\u2026",
+    "text": "S6.2(b) of this standard, vehicles manufactured on\nor after September 1, 2004 and before September 1, 2008 by a manufacturer that produces fewer than\n5,000 vehicles annually for sale in the United States may meet the requirements of"
+  },
+  {
+    "id": "c023",
+    "page": 2,
+    "clause_id": "S6.2(a)",
+    "heading": "Vehicles manufactured on or after September 1, 2008\u2026",
+    "text": "S6.2(a). Vehicles\nmanufactured on or after September 1, 2008 by small volume manufacturers must meet the requirements\nof"
+  },
+  {
+    "id": "c024",
+    "page": 2,
+    "clause_id": "S6.3",
+    "heading": "Side moving barrier crash.",
+    "text": "S6.3 Side moving barrier crash."
+  },
+  {
+    "id": "c025",
+    "page": 2,
+    "clause_id": "S6.3(a)",
+    "heading": "Vehicles manufactured before September 1, 2004. When the\u2026",
+    "text": "S6.3(a) Vehicles manufactured before September 1, 2004. When the vehicle is impacted laterally on either\nside by a barrier moving at 32 km/h with 50th percentile test dummies as specified in part 572 of this\nchapter at positions required for testing to Standard No. 208 (49 CFR 571.208), under the applicable\nconditions of S7, fuel spillage must not exceed the limits of"
+  },
+  {
+    "id": "c026",
+    "page": 2,
+    "clause_id": "S6.3(b)",
+    "heading": "Vehicles manufactured on or after September 1, 2004.\u2026",
+    "text": "S6.3(b) Vehicles manufactured on or after September 1, 2004. When the vehicle is impacted laterally on\neither side by a moving deformable barrier at 53 plus/minus 1.0 km/h with the appropriate 49 CFR part 572\ntest dummies specified in 571.214 at positions required for testing by S7.1.1, S7.2.1, or"
+  },
+  {
+    "id": "c027",
+    "page": 2,
+    "clause_id": "S7.2.2",
+    "heading": "of Standard 214, under the applicable conditions of",
+    "text": "S7.2.2 of Standard\n214, under the applicable conditions of"
+  },
+  {
+    "id": "c028",
+    "page": 2,
+    "clause_id": "S7",
+    "heading": "of this standard, fuel spillage shall not exceed\u2026",
+    "text": "S7 of this standard, fuel spillage shall not exceed the limits of"
+  },
+  {
+    "id": "c029",
+    "page": 2,
+    "clause_id": "S5.5",
+    "heading": "Page 2 \u2014 49 CFR 571.301",
+    "text": "S5.5\nPage 2 \u2014 49 CFR 571.301"
+  },
+  {
+    "id": "c030",
+    "page": 3,
+    "clause_id": "S6.3(c)(1)",
+    "heading": "Notwithstanding",
+    "text": "S6.3(c)(1) Notwithstanding"
+  },
+  {
+    "id": "c031",
+    "page": 3,
+    "clause_id": "S6.3(b)",
+    "heading": "of this standard, vehicles having a GVWR greater\u2026",
+    "text": "S6.3(b) of this standard, vehicles having a GVWR greater than 6,000 lb (2,722\nkg) may meet"
+  },
+  {
+    "id": "c032",
+    "page": 3,
+    "clause_id": "S6.3(a)",
+    "heading": "instead of",
+    "text": "S6.3(a) instead of"
+  },
+  {
+    "id": "c033",
+    "page": 3,
+    "clause_id": "S6.3(b)",
+    "heading": "of this standard until September 1, 2005.",
+    "text": "S6.3(b) of this standard until September 1, 2005."
+  },
+  {
+    "id": "c034",
+    "page": 3,
+    "clause_id": "S6.3(c)(2)",
+    "heading": "Notwithstanding",
+    "text": "S6.3(c)(2) Notwithstanding"
+  },
+  {
+    "id": "c035",
+    "page": 3,
+    "clause_id": "S6.3(b)",
+    "heading": "of this standard, vehicles having a GVWR greater\u2026",
+    "text": "S6.3(b) of this standard, vehicles having a GVWR greater than 6,000 lb (2,722\nkg) manufactured on or after September 1, 2005 must meet the requirements of"
+  },
+  {
+    "id": "c036",
+    "page": 3,
+    "clause_id": "S6.3(b)",
+    "heading": "of this standard unless they are excluded from",
+    "text": "S6.3(b) of this standard\nunless they are excluded from"
+  },
+  {
+    "id": "c037",
+    "page": 3,
+    "clause_id": "S6.3(b)",
+    "heading": "under the phase-in specified in this paragraph. Excluded\u2026",
+    "text": "S6.3(b) under the phase-in specified in this paragraph. Excluded vehicles\nmust meet the requirements of"
+  },
+  {
+    "id": "c038",
+    "page": 3,
+    "clause_id": "S6.3(a)",
+    "heading": "of this standard. For vehicles having a GVWR\u2026",
+    "text": "S6.3(a) of this standard. For vehicles having a GVWR greater than 6,000 lb\n(2,722 kg) manufactured on or after September 1, 2005 and before September 1, 2006, the number of\nvehicles complying with"
+  },
+  {
+    "id": "c039",
+    "page": 3,
+    "clause_id": "S6.3(b)",
+    "heading": "shall be not less than 90 percent of:\u2026",
+    "text": "S6.3(b) shall be not less than 90 percent of: (i) the manufacturer's average annual\nproduction of vehicles with a GVWR greater than 6,000 lb (2,722 kg) manufactured on or after September\n1, 2002 and before September 1, 2005; or (ii) the manufacturer's production of vehicles with a GVWR\ngreater than 6,000 lb (2,722 kg) on or after September 1, 2004 and before September 1, 2005. (iii)\nVehicles that have a GVWR greater than 6,000 lb (2,722 kg) and that are manufactured on or after\nSeptember 1, 2006 must meet the requirements of"
+  },
+  {
+    "id": "c040",
+    "page": 3,
+    "clause_id": "S6.3(b)",
+    "heading": "of this standard.",
+    "text": "S6.3(b) of this standard."
+  },
+  {
+    "id": "c041",
+    "page": 3,
+    "clause_id": "S6.3(c)(3)",
+    "heading": "Vehicles produced by more than one manufacturer. For\u2026",
+    "text": "S6.3(c)(3) Vehicles produced by more than one manufacturer. For the purpose of calculating average\nannual production of vehicles for each manufacturer and the number of vehicles manufactured by each\nmanufacturer under"
+  },
+  {
+    "id": "c042",
+    "page": 3,
+    "clause_id": "S6.3(c)(2)(i)",
+    "heading": "and",
+    "text": "S6.3(c)(2)(i) and"
+  },
+  {
+    "id": "c043",
+    "page": 3,
+    "clause_id": "S6.3(c)(2)(ii)",
+    "heading": "of this standard, a vehicle produced by more\u2026",
+    "text": "S6.3(c)(2)(ii) of this standard, a vehicle produced by more than one\nmanufacturer shall be attributed to a single manufacturer as follows, subject to"
+  },
+  {
+    "id": "c044",
+    "page": 3,
+    "clause_id": "S6.3(c)(4)",
+    "heading": "(i) A vehicle which is imported shall be\u2026",
+    "text": "S6.3(c)(4). (i) A vehicle\nwhich is imported shall be attributed to the importer. (ii) A vehicle manufactured in the United States by\nmore than one manufacturer, one of which also markets the vehicle, shall be attributed to the manufacturer\nthat markets the vehicle."
+  },
+  {
+    "id": "c045",
+    "page": 3,
+    "clause_id": "S6.3(c)(4)",
+    "heading": "A vehicle produced by more than one manufacturer\u2026",
+    "text": "S6.3(c)(4) A vehicle produced by more than one manufacturer shall be attributed to any one of the\nvehicle's manufacturers specified by an express written contract, reported to the National Highway Traffic\nSafety Administration under 49 CFR 568.6, between the manufacturer so specified and the manufacturer\nto which the vehicle would otherwise be attributed under"
+  },
+  {
+    "id": "c046",
+    "page": 3,
+    "clause_id": "S6.3(d)",
+    "heading": "Notwithstanding",
+    "text": "S6.3(d) Notwithstanding"
+  },
+  {
+    "id": "c047",
+    "page": 3,
+    "clause_id": "S6.3(b)",
+    "heading": "of this standard, vehicles with a GVWR of\u2026",
+    "text": "S6.3(b) of this standard, vehicles with a GVWR of 6,000 lb (2,722 kg) or less that\nare manufactured in two or more stages or altered (within the meaning of 49 CFR 567.7) after having been\npreviously certified in accordance with part 567 of this chapter may meet"
+  },
+  {
+    "id": "c048",
+    "page": 3,
+    "clause_id": "S6.3(a)",
+    "heading": "of this standard until September 1, 2005. Vehicles\u2026",
+    "text": "S6.3(a) of this standard until\nSeptember 1, 2005. Vehicles with a GVWR of 6,000 lb (2,722 kg) or less that are manufactured in two or\nmore stages or altered after having been previously certified and that are manufactured on or after\nSeptember 1, 2005 must meet the requirements of"
+  },
+  {
+    "id": "c049",
+    "page": 3,
+    "clause_id": "S6.3(e)",
+    "heading": "Notwithstanding",
+    "text": "S6.3(e) Notwithstanding"
+  },
+  {
+    "id": "c050",
+    "page": 3,
+    "clause_id": "S6.3(b)",
+    "heading": "and (c) of this standard, vehicles with a\u2026",
+    "text": "S6.3(b) and (c) of this standard, vehicles with a GVWR greater than 6,000 lb\n(2,722 kg) that are manufactured in two or more stages or altered (within the meaning of 49 CFR 567.7)\nafter having been previously certified in accordance with part 567 of this chapter may meet"
+  },
+  {
+    "id": "c051",
+    "page": 3,
+    "clause_id": "S6.3(a)",
+    "heading": "of this standard until September 1, 2006. Vehicles\u2026",
+    "text": "S6.3(a) of this\nstandard until September 1, 2006. Vehicles with a GVWR greater than 6,000 lb (2,722 kg) that are\nmanufactured in two or more stages or altered after having been previously certified and that are\nmanufactured on or after September 1, 2006 must meet the requirements of"
+  },
+  {
+    "id": "c052",
+    "page": 3,
+    "clause_id": "S6.4",
+    "heading": "Static rollover. When the vehicle is rotated on\u2026",
+    "text": "S6.4 Static rollover. When the vehicle is rotated on its longitudinal axis to each successive increment of 90\ndegrees, following an impact crash of S6.1, S6.2, or S6.3, fuel spillage shall not exceed the limits of"
+  },
+  {
+    "id": "c053",
+    "page": 3,
+    "clause_id": "S5.6",
+    "heading": "Page 3 \u2014 49 CFR 571.301",
+    "text": "S5.6.\nPage 3 \u2014 49 CFR 571.301"
+  },
+  {
+    "id": "c054",
+    "page": 4,
+    "clause_id": "S6.5",
+    "heading": "Moving contoured barrier crash. When the moving contoured\u2026",
+    "text": "S6.5 Moving contoured barrier crash. When the moving contoured barrier assembly traveling longitudinally\nforward at any speed up to and including 48 km/h impacts the test vehicle (school bus with a GVWR\nexceeding 4,536 kg) at any point and angle, under the applicable conditions of"
+  },
+  {
+    "id": "c055",
+    "page": 4,
+    "clause_id": "S7.1",
+    "heading": "and S7.5, fuel spillage shall not exceed the\u2026",
+    "text": "S7.1 and S7.5, fuel spillage\nshall not exceed the limits of"
+  },
+  {
+    "id": "c056",
+    "page": 4,
+    "clause_id": "S6.6",
+    "heading": "Anti-siphoning test for alcohol fuel vehicles. Each vehicle\u2026",
+    "text": "S6.6 Anti-siphoning test for alcohol fuel vehicles. Each vehicle shall have means that prevent any hose\nmade of vinyl plastic or rubber, with a length of not less than 1200 millimeters (mm) and an outside\ndiameter of not less than 5.2 mm, from contacting the level surface of the liquid fuel in the vehicle's fuel\ntank or fuel system, when the hose is inserted into the filler neck attached to the fuel tank with the fuel tank\nfilled to any level from 90 to 95 percent of capacity."
+  },
+  {
+    "id": "c057",
+    "page": 4,
+    "clause_id": "S7",
+    "heading": "Test conditions. The requirements of",
+    "text": "S7. Test conditions. The requirements of"
+  },
+  {
+    "id": "c058",
+    "page": 4,
+    "clause_id": "S6.5",
+    "heading": "shall be met under the following conditions. Where\u2026",
+    "text": "S6.5 shall be met under the\nfollowing conditions. Where a range is specified, the vehicle must be capable of meeting the requirements\nat all points within the range."
+  },
+  {
+    "id": "c059",
+    "page": 4,
+    "clause_id": "S7.1",
+    "heading": "General test conditions. The following conditions apply to\u2026",
+    "text": "S7.1 General test conditions. The following conditions apply to all tests."
+  },
+  {
+    "id": "c060",
+    "page": 4,
+    "clause_id": "S7.1.1",
+    "heading": "The fuel tank is filled to any level\u2026",
+    "text": "S7.1.1 The fuel tank is filled to any level from 90 to 95 percent of capacity with Stoddard solvent, having\nthe physical and chemical properties of type 1 solvent, Table I of ASTM D484-71 (incorporated by\nreference, see 571.5)."
+  },
+  {
+    "id": "c061",
+    "page": 4,
+    "clause_id": "S7.1.2",
+    "heading": "The fuel system other than the fuel tank\u2026",
+    "text": "S7.1.2 The fuel system other than the fuel tank is filled with Stoddard solvent to its normal operating level."
+  },
+  {
+    "id": "c062",
+    "page": 4,
+    "clause_id": "S7.1.3",
+    "heading": "In meeting the requirements of",
+    "text": "S7.1.3 In meeting the requirements of"
+  },
+  {
+    "id": "c063",
+    "page": 4,
+    "clause_id": "S6.1",
+    "heading": "through S6.3, if the vehicle has an electrically\u2026",
+    "text": "S6.1 through S6.3, if the vehicle has an electrically driven fuel pump\nthat normally runs when the vehicle's electrical system is activated, it is operating at the time of the barrier\ncrash."
+  },
+  {
+    "id": "c064",
+    "page": 4,
+    "clause_id": "S7.1.4",
+    "heading": "The parking brake is disengaged and the transmission\u2026",
+    "text": "S7.1.4 The parking brake is disengaged and the transmission is in neutral, except that in meeting the\nrequirements of"
+  },
+  {
+    "id": "c065",
+    "page": 4,
+    "clause_id": "S6.5",
+    "heading": "the parking brake is set.",
+    "text": "S6.5 the parking brake is set."
+  },
+  {
+    "id": "c066",
+    "page": 4,
+    "clause_id": "S7.1.5",
+    "heading": "Tires are inflated to manufacturer's specifications.",
+    "text": "S7.1.5 Tires are inflated to manufacturer's specifications."
+  },
+  {
+    "id": "c067",
+    "page": 4,
+    "clause_id": "S7.1.6",
+    "heading": "The vehicle, including test devices and instrumentation, is\u2026",
+    "text": "S7.1.6 The vehicle, including test devices and instrumentation, is loaded as follows: (a) Except as\nspecified in S7.1.1, a passenger car is loaded to its unloaded vehicle weight plus its rated cargo and\nluggage capacity weight, secured in the luggage area, plus the necessary test dummies as specified in S6,\nrestrained only by means that are installed in the vehicle for protection at its seating position. (b) Except as\nspecified in S7.1.1, a multipurpose passenger vehicle, truck, or bus with a GVWR of 4,536 kg or less is\nloaded to its unloaded vehicle weight, plus the necessary test dummies as specified in S6, plus 136 kg or\nits rated cargo and luggage capacity weight, whichever is less, secured in the load carrying area and\ndistributed as nearly as possible in proportion to its GAWR. For the purpose of this standard, unloaded\nvehicle weight does not include the weight of work-performing accessories. Each dummy is restrained only\nby means that are installed in the vehicle for protection at its seating position. (c) Except as specified in\nS7.1.1, a school bus with a GVWR greater than 4,536 kg is loaded to its unloaded vehicle weight, plus 54\nkg of unsecured mass at each designated seating position."
+  },
+  {
+    "id": "c068",
+    "page": 4,
+    "clause_id": "S7.2",
+    "heading": "Side moving barrier test conditions. (a) Vehicles manufactured\u2026",
+    "text": "S7.2 Side moving barrier test conditions. (a) Vehicles manufactured before September 1, 2004. The side\nmoving barrier crash test conditions are those specified in"
+  },
+  {
+    "id": "c069",
+    "page": 4,
+    "clause_id": "S8.2",
+    "heading": "of Standard No. 208 (49 CFR 571.208). (b)\u2026",
+    "text": "S8.2 of Standard No. 208 (49 CFR 571.208). (b)\nVehicles manufactured on or after September 1, 2004. The side moving deformable barrier crash test\nconditions are those specified in"
+  },
+  {
+    "id": "c070",
+    "page": 4,
+    "clause_id": "S8",
+    "heading": "of Standard 214 (49 CFR 571.214). Page 4\u2026",
+    "text": "S8 of Standard 214 (49 CFR 571.214).\nPage 4 \u2014 49 CFR 571.301"
+  },
+  {
+    "id": "c071",
+    "page": 5,
+    "clause_id": "S7.3",
+    "heading": "Rear moving barrier test conditions. (a) Vehicles manufactured\u2026",
+    "text": "S7.3 Rear moving barrier test conditions. (a) Vehicles manufactured before September 1, 2006. The rear\nmoving barrier test conditions are those specified in"
+  },
+  {
+    "id": "c072",
+    "page": 5,
+    "clause_id": "S8.2",
+    "heading": "of Standard No. 208 (49 CFR 571.208), except\u2026",
+    "text": "S8.2 of Standard No. 208 (49 CFR 571.208), except\nfor the positioning of the barrier and the vehicle. The barrier and test vehicle are positioned so that at\nimpact: (1) The vehicle is at rest in its normal attitude; (2) The barrier is traveling at 48 km/h with its face\nperpendicular to the longitudinal centerline of the vehicle; and (3) A vertical plane through the geometric\ncenter of the barrier impact surface and perpendicular to that surface coincides with the longitudinal\ncenterline of the vehicle. (b) Vehicles manufactured on or after September 1, 2006. The rear moving\ndeformable barrier is the same as that shown in Figure 2 of Standard No. 214 (49 CFR 571.214) and\nspecified in 49 CFR part 587, except as otherwise specified in paragraph"
+  },
+  {
+    "id": "c073",
+    "page": 5,
+    "clause_id": "S7.3(b)",
+    "heading": "The barrier and test vehicle are positioned so\u2026",
+    "text": "S7.3(b). The barrier and test\nvehicle are positioned so that at impact: (1) The vehicle is stationary; (2) The deformable face of the barrier\nis mounted on the barrier 50 mm (2 inches) lower than the height from the ground specified in Figure 2 of\nStandard No. 214; (3) The barrier is traveling 80 plus/minus 1.0 km/h; and (4) The barrier impacts the test\nvehicle with the longitudinal centerline of the vehicle parallel to the line of travel and perpendicular to the\nbarrier face within a tolerance of plus/minus 5 degrees. The test vehicle and barrier face are aligned so\nthat the barrier strikes the rear of the vehicle with 70 percent overlap toward either side of the vehicle."
+  },
+  {
+    "id": "c074",
+    "page": 5,
+    "clause_id": "S7.4",
+    "heading": "Static rollover test conditions. The vehicle is rotated\u2026",
+    "text": "S7.4 Static rollover test conditions. The vehicle is rotated about its longitudinal axis, with the axis kept\nhorizontal, to each successive increment of 90 degrees, 180 degrees, and 270 degrees at a uniform rate,\nwith 90 degrees of rotation taking place in any time interval from 1 to 3 minutes. After reaching each 90\ndegree increment the vehicle is held in that position for 5 minutes."
+  },
+  {
+    "id": "c075",
+    "page": 5,
+    "clause_id": "S7.5",
+    "heading": "Moving contoured barrier test conditions.",
+    "text": "S7.5 Moving contoured barrier test conditions."
+  },
+  {
+    "id": "c076",
+    "page": 5,
+    "clause_id": "S7.5.1",
+    "heading": "The moving barrier, which is mounted on a\u2026",
+    "text": "S7.5.1 The moving barrier, which is mounted on a carriage\nas specified in Figure 1, is of rigid construction, symmetrical about a vertical longitudinal plane. The\ncontoured impact surface, which is 629 mm high and 1,981 mm wide, conforms to the dimensions shown\nin Figure 2, and is attached to the carriage as shown in that figure. The ground clearance to the lower edge\nof the impact surface is 133 mm plus/minus 13 mm. The wheelbase is 3,048 mm plus/minus 50 mm."
+  },
+  {
+    "id": "c077",
+    "page": 5,
+    "clause_id": "S7.5.2",
+    "heading": "The moving contoured barrier, including the impact surface,\u2026",
+    "text": "S7.5.2 The moving contoured barrier, including the impact surface, supporting structure, and carriage, has\na mass of 1,814 kg plus/minus 23 kg with the mass distributed so that 408 kg plus/minus 11 kg is at each\nrear wheel and 499 kg plus/minus 11 kg is at each front wheel. The center of gravity is located 1,372 mm\nplus/minus 38 mm rearward of the front wheel axis, in the vertical longitudinal plane of symmetry, 401 mm\nplus/minus 13 mm above the ground."
+  },
+  {
+    "id": "c078",
+    "page": 5,
+    "clause_id": "S7.5.3",
+    "heading": "The moving contoured barrier has a solid nonsteerable\u2026",
+    "text": "S7.5.3 The moving contoured barrier has a solid nonsteerable front axle and fixed rear axle attached\ndirectly to the frame rails with no spring or other type of suspension system on any wheel. The moving\nbarrier assembly is equipped with a braking device capable of stopping its motion."
+  },
+  {
+    "id": "c079",
+    "page": 5,
+    "clause_id": "S7.5.4",
+    "heading": "The concrete surface upon which the vehicle is\u2026",
+    "text": "S7.5.4 The concrete surface upon which the vehicle is tested is level, rigid, and of uniform construction,\nwith a skid number of 75 when measured in accordance with ASTM E274-65T (incorporated by reference,\nsee 571.5) at 64 km/h, omitting water delivery as specified in paragraph 7.1 of that method."
+  },
+  {
+    "id": "c080",
+    "page": 5,
+    "clause_id": "S7.5.5",
+    "heading": "The barrier assembly is released from the guidance\u2026",
+    "text": "S7.5.5 The barrier assembly is released from the guidance mechanism immediately prior to impact with\nthe vehicle."
+  },
+  {
+    "id": "c081",
+    "page": 5,
+    "clause_id": "S7.6",
+    "heading": "The moving barrier assemblies specified in S7.2,",
+    "text": "S7.6 The moving barrier assemblies specified in S7.2,"
+  },
+  {
+    "id": "c082",
+    "page": 5,
+    "clause_id": "S7.5",
+    "heading": "are equipped with P205/75R15 pneumatic tires inflated to\u2026",
+    "text": "S7.5 are equipped with P205/75R15\npneumatic tires inflated to 200 kPa plus/minus 21 kPa."
+  },
+  {
+    "id": "c083",
+    "page": 5,
+    "clause_id": "S8",
+    "heading": "Phase-In schedule. Page 5 \u2014 49 CFR 571.301",
+    "text": "S8 Phase-In schedule.\nPage 5 \u2014 49 CFR 571.301"
+  },
+  {
+    "id": "c084",
+    "page": 6,
+    "clause_id": "S8.1",
+    "heading": "Rear impact test upgrade.",
+    "text": "S8.1 Rear impact test upgrade."
+  },
+  {
+    "id": "c085",
+    "page": 6,
+    "clause_id": "S8.1(a)",
+    "heading": "Vehicles manufactured on or after September 1, 2006\u2026",
+    "text": "S8.1(a) Vehicles manufactured on or after September 1, 2006 and before September 1, 2007. For vehicles\nmanufactured on or after September 1, 2006, and before September 1, 2007, the number of vehicles\ncomplying with"
+  },
+  {
+    "id": "c086",
+    "page": 6,
+    "clause_id": "S6.2(b)",
+    "heading": "of this standard must not be less than\u2026",
+    "text": "S6.2(b) of this standard must not be less than 40 percent of: (1) The manufacturer's\naverage annual production of vehicles manufactured on or after September 1, 2004, and before\nSeptember 1, 2007; or (2) The manufacturer's production on or after September 1, 2006, and before\nSeptember 1, 2007."
+  },
+  {
+    "id": "c087",
+    "page": 6,
+    "clause_id": "S8.1(b)",
+    "heading": "Vehicles manufactured on or after September 1, 2007\u2026",
+    "text": "S8.1(b) Vehicles manufactured on or after September 1, 2007 and before September 1, 2008. For vehicles\nmanufactured on or after September 1, 2007 and before September 1, 2008, the number of vehicles\ncomplying with"
+  },
+  {
+    "id": "c088",
+    "page": 6,
+    "clause_id": "S6.2(b)",
+    "heading": "of this standard must not be less than\u2026",
+    "text": "S6.2(b) of this standard must not be less than 70 percent of: (1) The manufacturer's\naverage annual production of vehicles manufactured on or after September 1, 2005, and before\nSeptember 1, 2008; or (2) The manufacturer's production on or after September 1, 2007, and before\nSeptember 1, 2008."
+  },
+  {
+    "id": "c089",
+    "page": 6,
+    "clause_id": "S8.1(c)",
+    "heading": "Vehicles manufactured on or after September 1, 2008.\u2026",
+    "text": "S8.1(c) Vehicles manufactured on or after September 1, 2008. For vehicles manufactured on or after\nSeptember 1, 2008, the number of vehicles complying with"
+  },
+  {
+    "id": "c090",
+    "page": 6,
+    "clause_id": "S6.2(b)",
+    "heading": "of this standard must be 100 percent of\u2026",
+    "text": "S6.2(b) of this standard must be 100 percent of\nthe manufacturer's production during that period."
+  },
+  {
+    "id": "c091",
+    "page": 6,
+    "clause_id": "S8.2",
+    "heading": "Vehicles manufactured in two or more stages. A\u2026",
+    "text": "S8.2 Vehicles manufactured in two or more stages. A final stage manufacturer or alterer may, at its option,\ncomply with the requirements set forth in"
+  },
+  {
+    "id": "c092",
+    "page": 6,
+    "clause_id": "S8.2.1",
+    "heading": "Vehicles manufactured on or after September 1, 2006\u2026",
+    "text": "S8.2.1 Vehicles manufactured on or after September 1, 2006 and before September 1, 2009 are not\nrequired to comply with the requirements specified in"
+  },
+  {
+    "id": "c093",
+    "page": 6,
+    "clause_id": "S6.2(b)",
+    "heading": "of this standard.",
+    "text": "S6.2(b) of this standard."
+  },
+  {
+    "id": "c094",
+    "page": 6,
+    "clause_id": "S8.2.2",
+    "heading": "Vehicles manufactured on or after September 1, 2009\u2026",
+    "text": "S8.2.2 Vehicles manufactured on or after September 1, 2009 must comply with the requirements specified\nin"
+  },
+  {
+    "id": "c095",
+    "page": 6,
+    "clause_id": "S6.2(b)",
+    "heading": "of this standard.",
+    "text": "S6.2(b) of this standard."
+  },
+  {
+    "id": "c096",
+    "page": 6,
+    "clause_id": "S8.3",
+    "heading": "Vehicles produced by more than one manufacturer.",
+    "text": "S8.3 Vehicles produced by more than one manufacturer."
+  },
+  {
+    "id": "c097",
+    "page": 6,
+    "clause_id": "S8.3.1",
+    "heading": "For the purpose of calculating average annual production\u2026",
+    "text": "S8.3.1 For the purpose of calculating average annual production of vehicles for each manufacturer and the\nnumber of vehicles manufactured by each manufacturer under S8.1, a vehicle produced by more than one\nmanufacturer must be attributed to a single manufacturer as follows, subject to S8.3.2: (a) A vehicle that is\nimported must be attributed to the importer. (b) A vehicle manufactured in the United States by more than\none manufacturer, one of which also markets the vehicle, must be attributed to the manufacturer that\nmarkets the vehicle."
+  },
+  {
+    "id": "c098",
+    "page": 6,
+    "clause_id": "S8.3.2",
+    "heading": "A vehicle produced by more than one manufacturer\u2026",
+    "text": "S8.3.2 A vehicle produced by more than one manufacturer must be attributed to any one of the vehicle's\nmanufacturers specified by an express written contract, reported to the National Highway Traffic Safety\nAdministration under 49 CFR part 586, between the manufacturer so specified and the manufacturer to\nwhich the vehicle would otherwise be attributed under"
+  },
+  {
+    "id": "c099",
+    "page": 6,
+    "clause_id": "S8.3.1",
+    "heading": "[40 FR 48353, Oct. 15, 1975, as amended]\u2026",
+    "text": "S8.3.1.\n[40 FR 48353, Oct. 15, 1975, as amended] Source: Electronic Code of Federal Regulations, Title 49, Part\n571.301. Public domain U.S. government regulatory text.\nPage 6 \u2014 49 CFR 571.301"
+  }
+]
